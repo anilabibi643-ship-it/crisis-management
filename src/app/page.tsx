@@ -10,7 +10,7 @@ export default function Home() {
       {/* Medium Size Image */}
       <div style={{ display: "flex", justifyContent: "center", marginBottom: "30px" }}>
         <img
-          src="https://images.unsplash.com/photo-1581092580485-4c4d1a63f05b?auto=format&fit=crop&w=800&q=80"
+          src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=800&q=80"
           alt="Crisis Management"
           style={{ width: "500px", height: "300px", objectFit: "cover", borderRadius: "8px" }}
         />
